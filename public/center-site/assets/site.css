@@ -4781,3 +4781,17 @@ body.v5-home #v5-shell{position:fixed;top:0;left:0;right:0}
 .v6-contactnav{position:sticky;top:146px;z-index:22;background:#f6f7f2;border-bottom:1px solid #31554426}.v6-contactnav .v5-tabs{padding:.45rem 0;flex-wrap:nowrap}[data-route="/contact"] :is(#pricing,#channels,#location){scroll-margin-top:209px}.v6-pricelead{margin:-.8rem 0 1.35rem;color:#4e6257;font-size:.95rem}.v6-back{display:inline-flex;align-items:center;min-height:44px;padding:.65rem .95rem;color:#235749;border:1px solid #30625052}.v6-back:hover{background:#dce9df}@media(max-width:810px){.v6-contactnav{top:68px}.v6-contactnav .v5-tabs{gap:.22rem;justify-content:space-between}.v6-contactnav .v5-tabs a{justify-content:center;min-width:0;flex:1;font-size:clamp(.74rem,3.1vw,.92rem);padding-inline:.18rem}.v6-contactnav small{display:none}[data-route="/contact"] :is(#pricing,#channels,#location){scroll-margin-top:128px}}[data-route="/contact"] #location{padding-block:clamp(2.4rem,5vw,4.75rem)}[data-route="/contact"] #location [class*="visitDetails"]{margin-top:1.35rem}.v7-direct{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid #345e4b32}.v7-directRates{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:810px){.v7-directRates{grid-template-columns:repeat(2,minmax(0,1fr))}}
 [hidden]{display:none!important;}
 .v6-contactnav .v5-tabs a[aria-current=location]{background:#28665e;color:white;border-color:#28665e}.v6-contactnav .v5-tabs a[aria-current=location] small{color:#d4f0e6}
+
+/* Brand and section hierarchy refinements */
+.v5-masttop .v5-brand small,.site-tail_footer__n4fVC .site-tail_brand__75JF3 small{color:#fff}
+.editorial_home__mSaPo .editorial_heroText__amHaA .hero-brand-lockup{display:flex;align-items:center;gap:.58em;margin:0;color:#fff;font:750 clamp(1.28rem,2.35vw,2.05rem)/1.16 var(--serif);letter-spacing:-.035em}
+.hero-brand-lockup img{display:block;flex:none;width:1.62em;height:1.62em;object-fit:contain}
+.editorial_home__mSaPo .editorial_heroText__amHaA h1{margin:.42rem 0 1.38rem;line-height:1.15}
+.editorial_home__mSaPo .editorial_heroText__amHaA .editorial_heroBody__hZS_h{margin-bottom:.85rem}
+.editorial_refFacts__QquzR article .editorial_bigNumber__ioYGX{font-family:var(--font-playfair, Georgia),Georgia,serif!important;font-size:clamp(4.4rem,8vw,8rem)!important;font-weight:750!important;line-height:.98!important;color:#24483e;letter-spacing:-.055em;white-space:nowrap;margin:.1rem 0 .7rem}
+.editorial_refFacts__QquzR article .editorial_bigNumber__ioYGX small{font-size:.31em;letter-spacing:-.025em}
+.editorial_v3__nYonR .editorial_kicker__TvSO_,.editorial_root__NmaYp .editorial_kicker__TvSO_,.v5-page .v5-tag,.site-tail_tag__4_2Yj{font-size:clamp(.96rem,1.4vw,1.13rem);font-weight:800;letter-spacing:.145em}
+@media(max-width:850px){
+ .editorial_home__mSaPo .editorial_heroText__amHaA h1{margin:.42rem 0 1.02rem}
+ .editorial_refFacts__QquzR article .editorial_bigNumber__ioYGX{font-size:clamp(1.95rem,7.3vw,4.3rem)!important}
+}
