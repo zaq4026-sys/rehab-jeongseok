@@ -4801,3 +4801,12 @@ body.v5-home #v5-shell{position:fixed;top:0;left:0;right:0}
 @media(max-width:850px){
  .editorial_home__mSaPo .editorial_heroText__amHaA{padding-top:calc(clamp(7.8rem,21svh,11rem) + 1.5rem);padding-bottom:3.35rem}
 }
+
+/* Give each part of the first-screen copy its own breathing room. */
+.editorial_home__mSaPo .editorial_heroText__amHaA h1{margin-block:1.35rem 2rem}
+.editorial_home__mSaPo .editorial_heroText__amHaA .editorial_heroBody__hZS_h{margin-bottom:0}
+.editorial_home__mSaPo .editorial_heroText__amHaA .editorial_actions__yUuJT{margin-top:2.1rem}
+@media(max-width:850px){
+ .editorial_home__mSaPo .editorial_heroText__amHaA h1{margin-block:.95rem 1.45rem}
+ .editorial_home__mSaPo .editorial_heroText__amHaA .editorial_actions__yUuJT{margin-top:1.55rem}
+}
