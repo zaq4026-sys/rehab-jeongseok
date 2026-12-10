@@ -4795,3 +4795,9 @@ body.v5-home #v5-shell{position:fixed;top:0;left:0;right:0}
  .editorial_home__mSaPo .editorial_heroText__amHaA h1{margin:.42rem 0 1.02rem}
  .editorial_refFacts__QquzR article .editorial_bigNumber__ioYGX{font-size:clamp(1.95rem,7.3vw,4.3rem)!important}
 }
+
+/* Keep the hero height unchanged while lowering the copy group. */
+.editorial_home__mSaPo .editorial_heroText__amHaA{padding-top:208px;padding-bottom:29px}
+@media(max-width:850px){
+ .editorial_home__mSaPo .editorial_heroText__amHaA{padding-top:calc(clamp(7.8rem,21svh,11rem) + 1.5rem);padding-bottom:3.35rem}
+}
