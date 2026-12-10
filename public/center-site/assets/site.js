@@ -1,9 +1,9 @@
-const imgAssets={"/images/center/window-rehab-space.jpg": "/center-site/assets/window-rehab-space.jpg", "/images/brand/logo-symbol-pure.png": "/center-site/assets/3142d7c8b42989ecf916.webp", "/images/center/main-space-2.png": "/center-site/assets/707535fcd334e43481ba.webp", "/images/center/main-space-1.png": "/center-site/assets/b6a3899c706c21f82f7c.webp", "/images/center/main-space-3.png": "/center-site/assets/43923f14f423410279f8.webp", "/images/center/consultation-room.png": "/center-site/assets/17dfc137c75ff418a680.webp", "/images/center/detail.png": "/center-site/assets/c5a0417d6d8cdaaa578d.webp"};
+const imgAssets={"/images/brand/logo-symbol-pure.png": "/center-site/assets/3142d7c8b42989ecf916.webp", "/images/center/main-space-2.png": "/center-site/assets/707535fcd334e43481ba.webp", "/images/center/main-space-1.png": "/center-site/assets/b6a3899c706c21f82f7c.webp", "/images/center/main-space-3.png": "/center-site/assets/43923f14f423410279f8.webp", "/images/center/consultation-room.png": "/center-site/assets/17dfc137c75ff418a680.webp", "/images/center/detail.png": "/center-site/assets/c5a0417d6d8cdaaa578d.webp"};
   document.addEventListener('click',e=>{
     const t=e.target.closest('button');
     if(!t)return;
     if(t.getAttribute('aria-controls')==='home-menu'){const m=t.closest('header').querySelector('nav');const open=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',open);m.style.display=open?'grid':'';}
-    if(t.parentElement.getAttribute('aria-label')==='메인 슬라이드 바꾸기'){const n=[...t.parentElement.children].indexOf(t);const p=['/images/center/main-space-1.png','/images/center/main-space-2.png','/images/center/main-space-3.png','/images/center/window-rehab-space.jpg'][n];const a=t.closest('section').querySelector('img');const slides=[
+    if(t.parentElement.getAttribute('aria-label')==='메인 슬라이드 바꾸기'){const n=[...t.parentElement.children].indexOf(t);const p=['/images/center/main-space-1.png','/images/center/main-space-2.png','/images/center/main-space-3.png','/images/center/consultation-room.png'][n];const a=t.closest('section').querySelector('img');const slides=[
  ['일상이 편안해지는','운동','걷기부터 다시 하고 싶은 운동까지','재활 전문가가 개개인의 속도에 맞춰 1:1로 지도합니다'],
  ['나에게 맞는','재활운동','움직임과 체형을 살펴봅니다','평가를 바탕으로 필요한 운동을 고릅니다'],
  ['다시 즐기는','취미와 운동','다시 하고 싶은 활동이 있다면','그 동작에 필요한 힘부터 차근차근 키웁니다'],

@@ -4810,3 +4810,10 @@ body.v5-home #v5-shell{position:fixed;top:0;left:0;right:0}
  .editorial_home__mSaPo .editorial_heroText__amHaA h1{margin-block:.95rem 1.45rem}
  .editorial_home__mSaPo .editorial_heroText__amHaA .editorial_actions__yUuJT{margin-top:1.55rem}
 }
+
+/* Keep the blue rehab bed visible in wide crops. */
+img[src$="/17dfc137c75ff418a680.webp"]{object-position:center 72%}
+.team-credentials{margin-top:1.25rem;padding-top:1.05rem;border-top:1px solid #cddbd4}
+.team-credentials h3{margin:0 0 .55rem;font-size:1.02rem}
+.team-credentials ul{display:flex;flex-wrap:wrap;gap:.45rem .55rem;margin:0;padding:0;list-style:none}
+.team-credentials li{padding:.3rem .62rem;border:1px solid #cddbd4;border-radius:.2rem;color:#23483e;font-size:.89rem;line-height:1.5}
